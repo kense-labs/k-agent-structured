@@ -1,7 +1,7 @@
 namespace agent_structured;
 
 import std;
-import .internal.core;
+import .internal.agent_structured_core;
 
 struct StructCheck {
     ok:           bool = false,
@@ -41,7 +41,7 @@ fn parse_output(json_text: const u8[:], required_key: const u8[:], min_fields: i
     if depth != 0 || colons < min_fields {
         return StructCheck { ok: false, rc: 2, field_count: colons, .. };
     }
-    let has_req = core::contains_sub(json_text, required_key);
+    let has_req = agent_structured_core::contains_sub(json_text, required_key);
     if !has_req {
         return StructCheck { ok: false, rc: 3, field_count: colons, has_required: false };
     }

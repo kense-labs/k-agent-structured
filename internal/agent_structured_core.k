@@ -1,4 +1,4 @@
-namespace core;
+namespace agent_structured_core;
 
 import std;
 
