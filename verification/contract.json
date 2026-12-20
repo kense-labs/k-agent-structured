@@ -1,0 +1,8 @@
+{
+  "scope": "结构化 JSON 对象输出校验器，检查花括号闭合平衡、键值对计数与必选字段存在性。",
+  "domain": "合法/截断 JSON 对象、必选字段匹配与非对象文本共 24 组状态。",
+  "mutant": [
+    "    if depth != 0 || colons < min_fields {",
+    "    if depth != 0 || colons <= min_fields {"
+  ]
+}
