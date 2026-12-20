@@ -1,6 +1,6 @@
 # k-agent-structured
 
-K1772 · 结构化输出校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1772 · 结构化输出校验 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 结构化 JSON 对象输出校验器，检查花括号闭合平衡、键值对计数与必选字段存在性。
 
@@ -11,7 +11,7 @@ K1772 · 结构化输出校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import agent_structured;`：
 
 ```sh
-k add kense-labs/k-agent-structured --version "^0.1.0"
+k add kense-labs/k-agent-structured --version "^0.1.1"
 k lock
 k audit
 ```
