@@ -10,14 +10,14 @@ struct StructCheck {
     has_required: bool = false,
 }
 
-fn structured_diagnostic(rc: i64) -> const u8[:] {
+inline fn structured_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "output is not a JSON object"; }
     if rc == 2 { return "unbalanced braces or too few fields"; }
     return "required field missing from structured output";
 }
 
-fn parse_output(json_text: const u8[:], required_key: const u8[:], min_fields: i64) -> StructCheck {
+inline fn parse_output(json_text: const u8[:], required_key: const u8[:], min_fields: i64) -> StructCheck {
     if json_text.len < 2 || json_text[0] != 123 || json_text[json_text.len - 1] != 125 || min_fields < 0 {
         return StructCheck { ok: false, rc: 1, .. };
     }
